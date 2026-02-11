@@ -52,7 +52,8 @@
 			   }
 			   return true;
 			}
-			   
+			
+			function convertTemp(t, u) {
 			   var t1;
 			   var u1;
 			   
@@ -66,7 +67,12 @@
 					t1 = t * (4/5);
                     u1 = "Réaumur";
 			   }
-			   
+			   return {value: t1, unit: u1};
+			}
+			if (!validateTemp(t)) {
+				return;
+			}
+
 			   alert("Temperature is "+t1+" in "+u1);
 			});
 		});
