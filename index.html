@@ -73,7 +73,10 @@
 				return;
 			}
 
-			   alert("Temperature is "+t1+" in "+u1);
+			var result = convertTemp(t, u);
+
+
+			   $("#result").html("Temperature is "+ result.value +" in "+ result.unit);
 			});
 		});
 	</script>
